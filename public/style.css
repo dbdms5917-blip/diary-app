@@ -1,0 +1,85 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif;
+  background: #f4f1ea;
+  color: #2b2b2b;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px 60px;
+}
+
+h1 { text-align: center; margin: 12px 0 24px; }
+h2 { margin: 0 0 16px; font-size: 1.15rem; }
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+label { display: block; margin: 12px 0 4px; font-weight: 600; font-size: 0.9rem; }
+
+input[type='text'],
+input[type='date'],
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d6d2c8;
+  border-radius: 8px;
+  font: inherit;
+  background: #fffdf8;
+}
+
+input:focus,
+textarea:focus { outline: 2px solid #8fb996; border-color: #8fb996; }
+
+textarea { resize: vertical; }
+
+.actions { display: flex; gap: 8px; margin-top: 16px; }
+
+.btn {
+  padding: 8px 16px;
+  border: 1px solid #cfcabd;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  font: inherit;
+}
+.btn:hover { background: #f1eee6; }
+.btn.primary { background: #3f8f5a; border-color: #3f8f5a; color: #fff; }
+.btn.primary:hover { background: #347a4c; }
+.btn.danger { color: #c0392b; border-color: #e6b8b2; }
+.btn.danger:hover { background: #fdecea; }
+.btn.small { padding: 4px 10px; font-size: 0.85rem; }
+
+.message { min-height: 1.2em; margin: 10px 0 0; font-size: 0.9rem; }
+.message.error { color: #c0392b; }
+.message.success { color: #2e7d4f; }
+
+.empty { color: #888; text-align: center; padding: 16px 0; }
+
+.diary-list { list-style: none; margin: 0; padding: 0; }
+
+.diary-item {
+  border: 1px solid #e6e2d8;
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 10px;
+  background: #fffdf8;
+}
+
+.diary-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; cursor: pointer; }
+.diary-date { font-size: 0.8rem; color: #7a7466; }
+.diary-title { margin: 2px 0 0; font-size: 1.05rem; font-weight: 700; word-break: break-word; }
+.diary-preview { margin: 6px 0 0; color: #555; font-size: 0.9rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.diary-body { margin-top: 10px; padding-top: 10px; border-top: 1px dashed #ddd8cb; white-space: pre-wrap; word-break: break-word; }
+.diary-buttons { display: flex; gap: 6px; margin-top: 12px; }
